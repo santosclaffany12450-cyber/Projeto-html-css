@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montsserat", sans-serif;
+}
+
+header {
+
+    margin: 3px 0 87px 20px;
+}
+
+.cabeça {
+    margin-left: 42px;
+    color: #17233D;
+    cursor: pointer;
+}
+
+.button-1 {
+    width: 124px;
+    margin: 42px;
+    height: 51px;
+    border-radius: 6px;
+    background-color: #4CB538;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: 1px 5px 30px greenyellow;
+}
+
+main {
+    display: flex;
+}
+
+img {
+    width: 595.18px;
+    height: 500px;
+    margin-left: 121px;
+    display: inline-block;
+}
+
+section {
+    margin-left: 50px;
+    display: inline-block;
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 62px;
+    font-weight: 700;
+    letter-spacing: 0, 6px;
+    height: 164px;
+    width: 582px;
+    color: #161A49;
+}
+
+p {
+    font-size: 18px;
+    font-weight: 400;
+    height: 99px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    text-align: justify;
+    width: 493px;
+    margin-bottom: 50px;
+}
+
+.button-2 {
+    color: #4CB538;
+    cursor: pointer;
+
+}
+
+@media screen and (max-width:900px) {
+    img{
+        display: block;
+        width: auto;
+        max-height: 260px;
+        margin-left: 0%;
+        margin-top: 100px;
+    }
+    section{
+        display: block;
+        margin-block: calc(10px - 100px);
+        text-align: center;
+        margin-left: 0%;
+        max-width: 312px;
+        position: relative;
+
+    }
+    .cabeça{
+        display: none;
+    }
+    main{
+        flex-direction: column-reverse;
+        align-items: center;
+        position: relative;
+        
+    }
+
+    h1{
+        width: auto;
+        height: 60px;
+        font-weight: 700;
+        font-size: 35px;
+        line-height: 30px;
+        Letter-spacing: 2px;
+        
+    }
+    p{
+        width: auto;
+        height: 165px;
+        font-size: 18px;
+        font-weight: 400;
+        Line-height:33px;
+        Letter-spacing:0.5px;
+        margin-top: 50px;
+    }
+    .button-1{
+        position: relative;
+        left: 50%;
+        top: -20px;
+    }
+    .button-2{
+        display: block;
+        margin-top: -40px;
+        margin-bottom: 50px;
+    }
+}
